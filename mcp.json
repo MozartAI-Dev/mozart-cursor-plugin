@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mozart": {
+      "url": "https://api.mozartai.com/mcp"
+    }
+  }
+}
